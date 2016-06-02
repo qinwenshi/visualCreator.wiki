@@ -8,5 +8,5 @@
 
 - [x] <del>黑苹果建议回邮</del>
 ####   民工子弟学校清单、联络
-- [ ] 线、柱图等标准图
-### 用于描述时间和发生事件的对应关系］http://www.theguardian.com/world/interactive/2013/feb/12/state-of-the-union-reading-level
+####   线、柱图等标准图
+####   用于描述时间和发生事件的对应关系］http://www.theguardian.com/world/interactive/2013/feb/12/state-of-the-union-reading-level
