@@ -11,5 +11,5 @@
 ####   ［用于描述时间和发生事件的对应关系］http://www.theguardian.com/world/interactive/2013/feb/12/state-of-the-union-reading-level
 
 ####   Strikingly代码大作战首页重做
-####   629-702展会申请
+- [x] <del>629-702展会申请</del>
 ####   社区云视图示意Demo
